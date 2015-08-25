@@ -1,7 +1,7 @@
 <% require 'json' %>
 {
   "title": "LogMessages - ERROR - by cf_app_name",
-  "visState": "<%= JSON.parse(<<ENDOFFJSON).to_json.gsub(/"/){ '\"' }
+  "visState": "<%= JSON.parse(<<'ENDOFFJSON').to_json.gsub(/"/) { '\"' }
     {
       "type": "pie",
       "params": {
@@ -39,7 +39,7 @@ ENDOFFJSON
   "savedSearchId": "LogMessages-ERROR",
   "version": 1,
   "kibanaSavedObjectMeta": {
-    "searchSourceJSON": "<%= JSON.parse(<<ENDOFFJSON).to_json.gsub(/"/){ '\"' }
+    "searchSourceJSON": "<%= JSON.parse(<<'ENDOFFJSON').to_json.gsub(/"/) { '\"' }
     {
       "filter": [
     
