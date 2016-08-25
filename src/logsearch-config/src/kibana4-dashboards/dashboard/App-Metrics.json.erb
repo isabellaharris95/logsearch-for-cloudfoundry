@@ -7,7 +7,7 @@
     [
       {
         "col": 1,
-        "id": "App-Memory-Usage",
+        "id": "App-METRIC-memory-usage",
         "row": 1,
         "size_x": 9,
         "size_y": 5,
@@ -22,7 +22,7 @@
         "type": "visualization"
       },
       {
-        "id": "App-CPU-Usage",
+        "id": "App-METRIC-CPU-usage",
         "type": "visualization",
         "size_x": 6,
         "size_y": 4,
@@ -30,7 +30,7 @@
         "row": 6
       },
       {
-        "id": "App-Disk-Usage",
+        "id": "App-METRIC-disk-usage",
         "type": "visualization",
         "size_x": 6,
         "size_y": 4,
@@ -38,7 +38,7 @@
         "row": 6
       },
       {
-        "id": "app-containerMetric",
+        "id": "[app]-Container-Metric",
         "type": "search",
         "size_x": 12,
         "size_y": 5,
@@ -47,9 +47,9 @@
         "columns": [
           "@cf.app",
           "@source.instance",
-          "container.cpu_percentage",
-          "container.disk_bytes",
-          "container.memory_bytes"
+          "containermetric.cpu_percentage",
+          "containermetric.disk_bytes",
+          "containermetric.memory_bytes"
         ],
         "sort": [
           "@timestamp",
@@ -57,6 +57,26 @@
         ]
       }
     ]
+ENDOFFJSON
+%>",
+  "uiStateJSON": "<%= JSON.parse(<<'ENDOFFJSON').to_json.gsub(/"/) { '\"' }
+    {
+      "P-1": {
+        "vis": {
+          "legendOpen": true
+        }
+      },
+      "P-3": {
+        "vis": {
+          "legendOpen": true
+        }
+      },
+      "P-4": {
+        "vis": {
+          "legendOpen": true
+        }
+      }
+    }
 ENDOFFJSON
 %>",
   "optionsJSON": "{\"darkTheme\":false}",

@@ -14,8 +14,7 @@
           "id": "1",
           "type": "count",
           "schema": "metric",
-          "params": {
-          }
+          "params": {}
         },
         {
           "id": "2",
@@ -23,19 +22,18 @@
           "schema": "bucket",
           "params": {
             "field": "@cf.app.raw",
-            "size": 25,
+            "size": 100000,
             "order": "desc",
             "orderBy": "1"
           }
         }
       ],
-      "listeners": {
-      }
+      "listeners": {}
     }
 ENDOFFJSON
 %>",
   "description": "",
-  "savedSearchId": "app-all",
+  "savedSearchId": "[app]-All",
   "version": 1,
   "kibanaSavedObjectMeta": {
     "searchSourceJSON": "<%= JSON.parse(<<'ENDOFFJSON').to_json.gsub(/"/) { '\"' }
